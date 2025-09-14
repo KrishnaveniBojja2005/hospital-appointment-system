@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Details</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            background-color: #f7f9fb;
+            font-family: 'Arial', sans-serif;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin-top: 50px;
+            padding: 25px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        .doctor-header {
+            display: flex;
+            align-items: center;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e0e0e0;
+            margin-bottom: 20px;
+        }
+        .doctor-header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .doctor-header .doctor-info h2 {
+            font-size: 26px;
+            font-weight: bold;
+            color: #000a79;
+            margin-bottom: 5px;
+        }
+        .doctor-header .doctor-info p {
+            font-size: 16px;
+            color: #555;
+            display: flex;
+            align-items: center;
+        }
+        .doctor-header .doctor-info p i {
+            color: #000c79;
+            margin-right: 10px;
+        }
+        .doctor-details-section {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #f1f8f9;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .doctor-details-section p {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #333;
+            display: flex;
+            align-items: center;
+        }
+        .doctor-details-section p i {
+            color: #2e48cc;
+            margin-right: 10px;
+        }
+        .doctor-introduction {
+            padding: 20px;
+            background-color: #e8f6f8;
+            border-radius: 8px;
+            color: #333;
+        }
+        .doctor-introduction h5 {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .btn-appointment {
+            display: inline-block;
+            background-color: #001c79;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+            margin-top: 20px;
+        }
+        .btn-appointment:hover {
+            background-color: #00184d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="doctorInfo" class="doctor-details">
+            <!-- Doctor details will be dynamically inserted here -->
+        </div>
+    </div>
+
+    <script src="doctor_details.js"></script>
+
+</body>
+</html>

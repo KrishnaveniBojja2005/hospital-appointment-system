@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Hospitals</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-color: #f4f6f9;
+        }
+        .search-container {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+        }
+        .image-container {
+            text-align: center;
+        }
+        .image-container img {
+            max-width: 100%;
+            border-radius: 10px;
+            height: auto;
+        }
+    </style>
+</head>
+<body class="container mt-5">
+    <div class="row">
+        <div class="col-md-6 search-container">
+            <h2>Search for a Hospital</h2>
+            <form id="searchForm" class="form-inline">
+                <input type="text" id="searchInput" class="form-control mr-2" placeholder="Enter hospital/doctor name" required>
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+
+            <div id="errorMessage" class="alert alert-danger mt-3" style="display: none;"></div>
+
+            <h2 class="mt-4">Search Results</h2>
+            <ul id="searchResults" class="list-group"></ul>
+        </div>
+
+        <div class="col-md-6 image-container">
+            <img src="bg3.jpg" alt="Search Illustration">
+        </div>
+    </div>
+
+    <script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Information</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('https://www.rayanhealthinfra.com/wp-content/uploads/2022/09/Hospital-023-1.jpg'); /* Set your background image URL here */
+            background-size: cover;
+            background-position: center;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background for readability */
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #008080;
+        }
+
+        input[type="text"] {
+            width: 70%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #008080;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #5DADE2;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2ECC71;
+        }
+
+        .results {
+            margin-top: 20px;
+        }
+
+        .disease {
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #008080;
+            border-radius: 4px;
+            background-color: #F4F6F9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Health Information</h1>
+        <input type="text" id="search" placeholder="Search for a disease...">
+        <button onclick="searchDisease()">Search</button>
+
+        <div id="results" class="results"></div>
+    </div>
+
+    <script>
+        const diseases = [
+            { name: "Diabetes", info: "A chronic disease that occurs when the body cannot effectively use insulin." },
+            { name: "Hypertension", info: "A condition in which the blood pressure in the arteries is persistently elevated." },
+            { name: "Asthma", info: "A condition in which your airways narrow and swell and may produce extra mucus." },
+            { name: "Cancer", info: "A disease in which abnormal cells divide uncontrollably and destroy body tissue." },
+            { name: "COVID-19", info: "A highly contagious respiratory illness caused by the coronavirus SARS-CoV-2." },
+            { name: "Heart Disease", info: "A range of conditions that affect your heart, including blood vessel diseases." },
+            { name: "Influenza", info: "A viral infection that attacks your respiratory system, including your nose, throat, and lungs." },
+            { name: "HIV/AIDS", info: "A disease caused by the human immunodeficiency virus that attacks the immune system." },
+            { name: "Tuberculosis", info: "A potentially serious infectious disease that primarily affects the lungs." },
+            { name: "Malaria", info: "A disease caused by parasites that are transmitted to people through the bites of infected mosquitoes." },
+            { name: "Chronic Kidney Disease", info: "A condition characterized by a gradual loss of kidney function." },
+            { name: "Alzheimer's Disease", info: "A progressive disease that destroys memory and other important mental functions." }
+        ];
+
+        function searchDisease() {
+            const query = document.getElementById('search').value.toLowerCase();
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = ""; // Clear previous results
+
+            const filteredDiseases = diseases.filter(disease => disease.name.toLowerCase().includes(query));
+
+            if (filteredDiseases.length > 0) {
+                filteredDiseases.forEach(disease => {
+                    const diseaseDiv = document.createElement('div');
+                    diseaseDiv.className = 'disease';
+                    diseaseDiv.innerHTML = `<h2>${disease.name}</h2><p>${disease.info}</p>`;
+                    resultsDiv.appendChild(diseaseDiv);
+                });
+            } else {
+                resultsDiv.innerHTML = "<p>No results found.</p>";
+            }
+        }
+    </script>
+</body>
+</html>

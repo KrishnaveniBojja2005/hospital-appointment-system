@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Details</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .hospital-name {
+            text-align: center;
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #000f80;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background-color: #000f80;
+            color: white;
+            padding: 15px;
+            border-radius: 10px 10px 0 0;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+        }
+
+        .card-header i {
+            margin-right: 10px;
+        }
+
+        .btn-teal {
+            background-color: #000280;
+            border-color: #000b80;
+            color: #fff;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .btn-teal:hover {
+            background-color: #010056;
+            border-color: #000656;
+        }
+
+        .btn-back {
+            background-color: #5dade2;
+            border-color: #5dade2;
+            color: #fff;
+            transition: background-color 0.3s;
+            margin-bottom: 20px;
+        }
+
+        .btn-back:hover {
+            background-color: #357abd;
+            border-color: #357abd;
+        }
+
+        .decorative-line {
+            height: 3px;
+            width: 100%;
+            background-color: #003c80;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .light-decorative-line {
+            height: 1px;
+            width: 95%;
+            background-color: #ddd;
+            margin: 15px auto;
+        }
+
+        .icon {
+            font-size: 1.5em;
+            color: #001780;
+        }
+
+        .contact-info {
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+            border: 1px solid #ddd;
+        }
+
+        .photo-gallery img {
+            width: 100%;
+            height: 300px;
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+
+        .doctor-card {
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            transition: box-shadow 0.3s;
+        }
+
+        .doctor-card:hover {
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .doctor-photo {
+            width: 100%;
+            height: 120px;
+            border-radius: 10px;
+        }
+
+        /* Additional styling */
+        .section-heading {
+            color: #020080;
+            font-size: 1.2em;
+            margin-top: 15px;
+            text-decoration: underline;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .info-item i {
+            margin-right: 8px;
+            color: #000480;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <h2 id="hospitalName" class="hospital-name">Hospital Name</h2>
+
+        <!-- Back Button -->
+        <button id="backButton" class="btn btn-back">
+            <i class="fas fa-arrow-left"></i> Back to Registered Hospitals
+        </button>
+        
+        <div id="hospitalDetails" class="card p-4 shadow-sm">
+            <div class="card-header">
+                <i class="fas fa-hospital icon"></i> Hospital Details
+            </div>
+            <div class="card-body">
+                <!-- Hospital details will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Appointments Made Button -->
+        <button id="appointmentsMadeButton" class="btn btn-teal mt-3">
+            <i class="fas fa-calendar-check"></i> View Appointments Made
+        </button>
+    </div>
+
+    <script src="hospital_details.js"></script>
+</body>
+</html>

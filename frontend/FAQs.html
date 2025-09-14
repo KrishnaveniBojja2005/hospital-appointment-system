@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Frequently Asked Questions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 0;
+            background-color: #f9f9f9;
+            background-image: url('https://images.saymedia-content.com/.image/t_share/MTkyOTkyMzE2OTQ3MjQ0MjUz/website-background-templates.jpg');
+            background-size: cover; /* Cover the entire body */
+        background-position: center; /* Center the image */
+        background-repeat: no-repeat;  
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            max-height: 400px; /* Set a max height for scrolling */
+            overflow-y: auto; /* Enable vertical scrolling */
+        }
+        .faq {
+            margin-bottom: 20px;
+        }
+        .faq h2 {
+            font-size: 1.5em;
+            color: #2980b9;
+            cursor: pointer;
+            margin: 10px 0;
+        }
+        .faq p {
+            display: none;
+            margin: 0;
+            font-size: 1.1em;
+            color: #34495e;
+        }
+        .contact-container {
+            margin-top: 40px;
+            text-align: center;
+        }
+        .contact-form {
+            display: inline-block;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact-form button {
+            background-color: #2980b9;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .contact-form button:hover {
+            background-color: #217dbb;
+        }
+        .response-message {
+            margin-top: 20px;
+            color: green;
+            font-weight: bold;
+            display: none; /* Initially hidden */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Frequently Asked Questions</h1>
+    <div class="faq-container">
+        <div class="faq">
+            <h2>1. What services do you offer?</h2>
+            <p>We offer a range of services including primary care, preventive care, and specialized treatments tailored to meet your health needs.</p>
+        </div>
+        <div class="faq">
+            <h2>2. How can I make an appointment?</h2>
+            <p>You can make an appointment by calling our office or using the online appointment system on our website.</p>
+        </div>
+        <div class="faq">
+            <h2>3. What should I bring to my first appointment?</h2>
+            <p>Please bring a valid ID, your insurance card (if applicable), and any relevant medical records.</p>
+        </div>
+        <div class="faq">
+            <h2>4. Do you accept insurance?</h2>
+            <p>Yes, we accept a variety of insurance plans. Please check with our office for specific details.</p>
+        </div>
+        <div class="faq">
+            <h2>5. What if I don't have insurance?</h2>
+            <p>We offer a sliding scale fee based on income for those without insurance. Please contact our office for more information.</p>
+        </div>
+        <div class="faq">
+            <h2>6. Are your services confidential?</h2>
+            <p>Yes, all patient information is kept confidential according to HIPAA regulations.</p>
+        </div>
+        <div class="faq">
+            <h2>7. How can I access my medical records?</h2>
+            <p>You can request access to your medical records through our patient portal or by contacting our office directly.</p>
+        </div>
+        <div class="faq">
+            <h2>8. What are your office hours?</h2>
+            <p>Our office is open Monday to Friday from 8 AM to 5 PM, and Saturday from 9 AM to 1 PM.</p>
+        </div>
+        <div class="faq">
+            <h2>9. Do you offer telehealth services?</h2>
+            <p>Yes, we offer telehealth services for certain appointments. Please check with our office for more details.</p>
+        </div>
+        <div class="faq">
+            <h2>10. Can I change my appointment?</h2>
+            <p>Yes, you can change your appointment by contacting our office at least 24 hours in advance.</p>
+        </div>
+        <div class="faq">
+            <h2>11. What should I do if I have a medical emergency?</h2>
+            <p>In case of a medical emergency, please call 911 or go to your nearest emergency room.</p>
+        </div>
+        <div class="faq">
+            <h2>12. How do you handle patient feedback?</h2>
+            <p>We value patient feedback and encourage you to share your thoughts with us. Feedback can be submitted through our website or in person.</p>
+        </div>
+        <div class="faq">
+            <h2>13. Are there any community programs available?</h2>
+            <p>Yes, we offer several community programs aimed at promoting health and wellness. Check our website for more information.</p>
+        </div>
+    </div>
+
+    <div class="contact-container">
+        <h2>Have More Questions?</h2>
+        <div class="contact-form">
+            <input type="text" id="user-name" placeholder="Your Name" required>
+            <input type="email" id="user-email" placeholder="Your Email" required>
+            <textarea id="user-question" rows="4" placeholder="Your Question" required></textarea>
+            <button id="submit-btn">Submit</button>
+            <div class="response-message" id="response-message"></div>
+        </div>
+    </div>
+
+    <script>
+        const faqs = document.querySelectorAll('.faq h2');
+        faqs.forEach(faq => {
+            faq.addEventListener('click', () => {
+                const answer = faq.nextElementSibling;
+                answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+
+        document.getElementById('submit-btn').addEventListener('click', () => {
+            const name = document.getElementById('user-name').value;
+            const email = document.getElementById('user-email').value;
+            const question = document.getElementById('user-question').value;
+            const responseMessage = document.getElementById('response-message');
+
+            if (name && email && question) {
+                responseMessage.textContent = 'Thank you for contacting us! A response will be sent to your registered email.';
+                responseMessage.style.display = 'block'; // Show the message
+                responseMessage.style.color = 'green'; // Set color for success
+                document.getElementById('user-name').value = '';
+                document.getElementById('user-email').value = '';
+                document.getElementById('user-question').value = '';
+            } else {
+                responseMessage.textContent = 'Please fill out all fields.';
+                responseMessage.style.display = 'block'; // Show the message
+                responseMessage.style.color = 'red'; // Change color for error
+            }
+        });
+    </script>
+
+</body>
+</html>

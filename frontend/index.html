@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Registration</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+    background-color: #F4F6F9;
+    font-family: 'Arial', sans-serif;
+}
+
+h2 {
+    color: #001a80; /* Teal */
+}
+
+h4 {
+    color: #2e4bcc; /* Bright Green */
+}
+
+.text-teal {
+    color: #001180; /* Teal */
+}
+
+.container {
+    max-width: 1200px; /* Limit the width for better readability */
+}
+
+.form-control {
+    border: 1px solid #5DADE2; /* Soft Blue */
+    border-radius: 5px;
+}
+
+.form-control:focus {
+    border-color: #001a80; /* Teal */
+    box-shadow: 0 0 5px rgba(0, 35, 140, 0.5); /* Teal shadow */
+}
+
+.btn {
+    border-radius: 5px; /* Rounded buttons */
+}
+
+.btn-teal {
+    background-color: #0b0080; /* Teal */
+    color: white;
+}
+
+.btn-teal:hover {
+    background-color: #000966; /* Darker teal on hover */
+}
+
+.shadow-sm {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Soft shadow for form */
+}
+
+.rounded {
+    border-radius: 10px; /* Rounded corners for the form */
+}
+
+textarea {
+    resize: vertical; /* Allow only vertical resizing */
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+/* Decorative line style */
+.decorative-line {
+    border-top: 2px solid #5DADE2; /* Soft Blue */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"> <!-- Font Awesome for icons -->
+</head>
+<body>
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Register Hospital</h2>
+        <hr class="my-4 decorative-line"> <!-- Decorative line -->
+        <form id="hospitalForm" class="p-4 rounded shadow-sm bg-light">
+            <div id="step1" class="step mb-4">
+                <h4 class="text-teal"><i class="fas fa-hospital-alt"></i> Hospital Details</h4> <!-- Icon added -->
+                <div class="form-group">
+                    <input type="text" id="hospitalName" class="form-control" placeholder="Hospital Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="govID" class="form-control" placeholder="Government Issued ID" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="hospitalAddress" class="form-control" placeholder="Hospital Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="hospitalPhone" class="form-control" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="hospitalEmail" class="form-control" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="hospitalIntroduction" class="form-control" placeholder="Introduction" required></textarea>
+                </div>                
+                <div class="form-group">
+                    <input type="text" id="hospitalOpeningTimings" class="form-control" placeholder="Opening Timings" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="hospitalClosingTimings" class="form-control" placeholder="Closing Timings" required>
+                </div>
+                <div class="form-group">
+                    <input type="file" id="hospitalPhotos" class="form-control" placeholder="Upload Hospital Photos" accept="image/*" multiple required>
+                </div>
+                
+                <button type="button" class="btn btn-teal" id="nextBtn1"><i class="fas fa-arrow-right"></i> Next</button>
+            </div>
+         
+            <div id="doctorStepsContainer" style="display:none;">
+                <div class="doctorDetailsContainer">
+                    <!-- Doctor Details Template -->
+                </div>
+                <button type="button" class="btn btn-secondary" id="prevBtn1"><i class="fas fa-arrow-left"></i> Previous</button>
+                <button type="button" class="btn btn-teal" id="nextDoctorBtn"><i class="fas fa-plus-circle"></i> Next Doctor</button>
+                <button type="submit" class="btn btn-teal"><i class="fas fa-check-circle"></i> Register Hospital</button>
+            </div>
+        </form>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

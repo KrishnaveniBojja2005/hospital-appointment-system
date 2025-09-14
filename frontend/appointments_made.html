@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments Made</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            background-color: #f7f9fb;
+        }
+        .container {
+            margin-top: 50px;
+            max-width: 1200px;
+        }
+        .appointment-card {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+        .appointment-card h5 {
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+        }
+        .appointment-card h5 i {
+            margin-right: 10px;
+            color: #003c80;
+        }
+        .appointment-card p {
+            margin: 5px 0;
+        }
+        .appointment-card button {
+            margin-right: 10px;
+        }
+        .divider {
+            border-top: 1px solid #e0e0e0;
+            margin: 15px 0;
+        }
+        #loadingMessage {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.2rem;
+            color: #555;
+        }
+        .btn-teal {
+            background-color: #626fd6;
+            border-color: #6177d6;
+        }
+        .btn-teal:hover {
+            background-color: #7793e0;
+            border-color: #5164de;
+        }
+        @media (max-width: 768px) {
+            .appointment-card {
+                padding: 10px;
+            }
+            .appointment-card h5 {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2 style="background-color:rgb(31, 55, 176);color:#ddd"><center><b>Appointments Made</b></center></h2>
+        <div id="appointmentsList"></div>
+        <!-- Back button with teal color -->
+        <button id="backButton" class="btn btn-secondary mt-3" style="background-color: #0c379d; border-color: #0c379d;">Back</button>
+    </div>
+
+    <script src="appointments_made.js"></script>
+</body>
+</html>

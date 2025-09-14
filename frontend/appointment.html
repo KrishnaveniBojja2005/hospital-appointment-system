@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Appointment</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        body {
+            background-color: #f7f9fb;
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            max-width: 1200px;
+            margin-top: 50px;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #002080; /* Teal color for the heading */
+        }
+        .form-group {
+            position: relative;
+            margin-bottom: 20px; /* Add space between fields */
+        }
+        .form-control {
+            border-radius: 5px;
+        }
+        .form-control:focus {
+            border-color: #001780;
+            box-shadow: 0 0 5px rgba(0, 21, 128, 0.5);
+        }
+        .icon {
+            margin-right: 10px; /* Space between icon and label */
+            color: #002280;
+            font-size: 20px; /* Adjust icon size */
+        }
+        .divider {
+            height: 1px;
+            background-color: #003780;
+            margin: 20px 0;
+        }
+        button[type="submit"] {
+            background-color: #002b80;
+            border-color: #001380;
+            width: 100%;
+            margin-top: 10px;
+        }
+        button[type="submit"]:hover {
+            background-color: #001572;
+            border-color: #000972;
+        }
+        .footer-text {
+            text-align: center;
+            margin-top: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2><i class="fas fa-calendar-plus"></i> Make an Appointment</h2>
+        <div class="divider"></div>
+        <form id="appointmentForm">
+            <div class="form-group">
+                <label for="patientName"><i class="fas fa-user icon"></i> Patient Name</label>
+                <input type="text" class="form-control" id="patientName" required>
+            </div>
+            <div class="form-group">
+                <label for="patientAge"><i class="fas fa-user-md icon"></i> Patient Age</label>
+                <input type="number" class="form-control" id="patientAge" required>
+            </div>
+            <div class="form-group">
+                <label for="contactInfo"><i class="fas fa-phone-alt icon"></i> Contact Info</label>
+                <input type="text" class="form-control" id="contactInfo" required>
+            </div>
+            <div class="form-group">
+                <label for="email"><i class="fas fa-envelope icon"></i> Email</label>
+                <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="appointmentDate"><i class="fas fa-calendar-alt icon"></i> Appointment Date</label>
+                <input type="datetime-local" class="form-control" id="appointmentDate" required>
+            </div>
+            <div class="form-group">
+                <label for="doctorName"><i class="fas fa-user-md icon"></i> Doctor Name</label>
+                <input type="text" class="form-control" id="doctorName" required>
+            </div>
+            <div class="form-group">
+                <label for="disease"><i class="fas fa-stethoscope icon"></i> Disease</label>
+                <input type="text" class="form-control" id="disease" required>
+            </div>
+            <div class="form-group">
+                <label for="symptoms"><i class="fas fa-symptom icon"></i> Symptoms</label>
+                <textarea class="form-control" id="symptoms" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="additionalComments"><i class="fas fa-comments icon"></i> Additional Comments</label>
+                <textarea class="form-control" id="additionalComments" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Appointment</button>
+        </form>
+        <div class="footer-text">
+            <p>Thank you for choosing our services!</p>
+        </div>
+    </div>
+
+    <script src="appointment.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaccination Updates</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            
+            background-color: #f4f6f9;
+            font-family: 'Arial', sans-serif;
+            color: #333;
+        }
+
+        .container {
+            margin-top: 50px;
+            max-width: 800px;
+        }
+
+        h2 {
+            color: #0056b3;
+            font-weight: bold;
+        }
+
+        .update-card {
+            margin-bottom: 20px;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .update-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .update-card h5 {
+            color: #0056b3;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .update-card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .update-card img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .form-group label {
+            font-weight: bold;
+            color: #0056b3;
+        }
+
+        .btn-primary {
+            background-color: #0056b3;
+            border-color: #0056b3;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #004494;
+        }
+
+        input, textarea {
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            padding: 10px;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+            transition: border-color 0.3s ease;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #0056b3;
+        }
+
+        .icon {
+            margin-right: 10px;
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Vaccination Updates</h2>
+        <div id="updatesList"></div>
+
+        <h2 class="mt-5">Post Vaccination Update</h2>
+        <form id="updateForm" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="vaccineName">Vaccine Name</label>
+                <input type="text" class="form-control" id="vaccineName" required>
+            </div>
+            <div class="form-group">
+                <label for="vaccineType">Vaccine Type</label>
+                <input type="text" class="form-control" id="vaccineType" required>
+            </div>
+            <div class="form-group">
+                <label for="manufacturer">Manufacturer</label>
+                <input type="text" class="form-control" id="manufacturer" required>
+            </div>
+            <div class="form-group">
+                <label for="ageGroup">Age Group</label>
+                <input type="text" class="form-control" id="ageGroup" required>
+            </div>
+            <div class="form-group">
+                <label for="availableDoses">Available Doses</label>
+                <input type="number" class="form-control" id="availableDoses" required>
+            </div>
+            <div class="form-group">
+                <label for="appointmentDate">Appointment Date</label>
+                <input type="date" class="form-control" id="appointmentDate" required>
+            </div>
+            <div class="form-group">
+                <label for="sideEffects">Side Effects</label>
+                <input type="text" class="form-control" id="sideEffects">
+            </div>
+            <div class="form-group">
+                <label for="expirationDate">Expiration Date</label>
+                <input type="date" class="form-control" id="expirationDate">
+            </div>
+            <div class="form-group">
+                <label for="location">Location</label>
+                <input type="text" class="form-control" id="location" required>
+            </div>
+            <div class="form-group">
+                <label for="contactInfo">Contact Info</label>
+                <input type="text" class="form-control" id="contactInfo" required>
+            </div>
+            <div class="form-group">
+                <label for="details">Details</label>
+                <textarea class="form-control" id="details" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="image">Upload Image</label>
+                <input type="file" class="form-control-file" id="image" accept="image/*">
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Update</button>
+        </form>
+    </div>
+
+    <script src="vaccination.js"></script>
+</body>
+</html>    

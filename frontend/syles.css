@@ -1,0 +1,59 @@
+body {
+    background-color: #F4F6F9;
+    font-family: 'Arial', sans-serif;
+}
+
+h2 {
+    color: #008080; /* Teal */
+}
+
+h4 {
+    color: #2ECC71; /* Bright Green */
+}
+
+.text-teal {
+    color: #008080; /* Teal */
+}
+
+.container {
+    max-width: 800px; /* Limit the width for better readability */
+}
+
+.form-control {
+    border: 1px solid #5DADE2; /* Soft Blue */
+    border-radius: 5px;
+}
+
+.form-control:focus {
+    border-color: #008080; /* Teal */
+    box-shadow: 0 0 5px rgba(0, 140, 140, 0.5); /* Teal shadow */
+}
+
+.btn {
+    border-radius: 5px; /* Rounded buttons */
+}
+
+.btn-teal {
+    background-color: #008080; /* Teal */
+    color: white;
+}
+
+.btn-teal:hover {
+    background-color: #006666; /* Darker teal on hover */
+}
+
+.shadow-sm {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Soft shadow for form */
+}
+
+.rounded {
+    border-radius: 10px; /* Rounded corners for the form */
+}
+
+textarea {
+    resize: vertical; /* Allow only vertical resizing */
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
